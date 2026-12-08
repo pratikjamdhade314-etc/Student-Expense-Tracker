@@ -1,4 +1,0 @@
-*.exe
-expenses.txt
-.vscode/
-.idea/
